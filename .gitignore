@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.key
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+dist/
+build/
+.DS_Store
